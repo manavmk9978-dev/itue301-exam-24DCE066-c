@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment credentials - keep only .env.example files public
+**/.env
+**/.env.local
+**/.env.development
+**/.env.production
+**/.env.test
+
+# Build and test outputs
+frontend/dist/
+coverage/
+backend/logs/
+*.log
+
+# Editor and operating-system files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Vite development cache
+.vite/
+**/.vite/
